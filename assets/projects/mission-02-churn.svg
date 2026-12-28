@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="MISSION-02 Customer Churn Predictor">
+  <defs>
+    <linearGradient id="m2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="65%" stop-color="#0B0D14"/>
+      <stop offset="100%" stop-color="#07131D"/>
+    </linearGradient>
+    <radialGradient id="m2glow" cx="0.82" cy="0.45" r="0.40">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="m2area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m2top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="60%" stop-color="#FCEE0A"/>
+      <stop offset="100%" stop-color="#FF2A6D" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="m2grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182330" stroke-width="0.65"/>
+    </pattern>
+    <filter id="m2blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="m2clip">
+      <polygon points="0,18 18,0 900,0 900,242 882,260 0,260"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#m2clip)">
+    <rect width="900" height="260" fill="url(#m2bg)"/>
+    <rect width="900" height="260" fill="url(#m2grid)"/>
+    <rect width="900" height="260" fill="url(#m2glow)"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#m2top)"/>
+
+    <g transform="translate(36, 0)">
+      <polygon points="0,34 10,24 218,24 218,48 208,58 0,58" fill="#0B131E" stroke="#00E5FF" stroke-width="1"/>
+      <circle cx="16" cy="41" r="3.5" fill="#00E5FF"/>
+      <text x="28" y="45" fill="#00E5FF" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1.4">MISSION-02 // APPLIED ML</text>
+
+      <text x="0" y="114" fill="#F5F5F5" font-family="'Segoe UI','Bahnschrift',sans-serif" font-size="31" font-weight="700" letter-spacing="0.4">Customer Churn Predictor</text>
+      <rect x="0" y="132" width="120" height="2.5" fill="#00E5FF"/>
+      <rect x="128" y="132" width="38" height="2.5" fill="#FCEE0A"/>
+      <rect x="174" y="132" width="16" height="2.5" fill="#FF2A6D"/>
+
+      <text x="0" y="168" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="14">Interactive Streamlit web dashboard scoring travel &amp; airline</text>
+      <text x="0" y="188" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="14">customer churn risk using a scikit-learn Random Forest model.</text>
+
+      <text x="0" y="232" fill="#FCEE0A" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="11" letter-spacing="0.9">STATUS: PUBLIC REPO  ·  6 INPUT FEATURES  ·  STREAMLIT UI</text>
+    </g>
+
+    <!-- Right Conceptual Curve -->
+    <g transform="translate(534, 30)">
+      <polygon points="0,12 12,0 336,0 336,188 324,200 0,200" fill="#080A10" fill-opacity="0.90" stroke="#223044" stroke-width="1"/>
+      <text x="16" y="22" fill="#00E5FF" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="10" letter-spacing="1.4">INFERENCE CURVE // CONCEPTUAL</text>
+
+      <line x1="26" y1="150" x2="310" y2="150" stroke="#253042" stroke-width="1"/>
+      <line x1="26" y1="48" x2="26" y2="150" stroke="#253042" stroke-width="1"/>
+      <line x1="26" y1="99" x2="310" y2="99" stroke="#FF2A6D" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+
+      <path d="M 26 142 C 92 142, 124 128, 168 99 C 212 70, 248 58, 310 55 L 310 150 L 26 150 Z" fill="url(#m2area)"/>
+      <path d="M 26 142 C 92 142, 124 128, 168 99 C 212 70, 248 58, 310 55" fill="none" stroke="#00E5FF" stroke-width="2.4" filter="url(#m2blur)"/>
+
+      <circle cx="168" cy="99" r="6" fill="#0B0D14" stroke="#FCEE0A" stroke-width="2.2" filter="url(#m2blur)"/>
+      <circle cx="168" cy="99" r="2.2" fill="#F5F5F5"/>
+      <text x="154" y="84" text-anchor="end" fill="#FCEE0A" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="10">P(churn)</text>
+      <text x="306" y="93" text-anchor="end" fill="#FF2A6D" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="9">THRESHOLD</text>
+
+      <text x="26" y="178" fill="#A0A0A0" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="9.5" letter-spacing="0.6">INPUTS → ENCODE → RANDOM FOREST → SCORE</text>
+    </g>
+
+    <polygon points="0,18 18,0 900,0 900,242 882,260 0,260" fill="none" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.72"/>
+  </g>
+</svg>
