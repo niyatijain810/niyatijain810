@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 142" width="960" height="142" role="img" aria-label="External Deployed ML Projects">
+  <rect width="960" height="142" fill="#050609"/>
+  <polygon points="10,16 18,8 474,8 474,126 466,134 10,134" fill="#0B0D14" stroke="#FF2A6D" stroke-width="1.2"/>
+  <text x="26" y="30" fill="#FF2A6D" font-family="'Cascadia Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">MISSION-03 // EXTERNAL DEPLOY (HUGGING FACE SPACES)</text>
+  <text x="26" y="58" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="20" font-weight="700">AI Waste Classifier</text>
+  <text x="26" y="82" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">Image classification model sorting waste categories to support</text>
+  <text x="26" y="99" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">recycling and responsible disposal via interactive photo upload.</text>
+  <text x="26" y="120" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9">STATUS: DEPLOYED EXTERNALLY  ·  VISION ML</text>
+
+  <polygon points="486,16 494,8 950,8 950,126 942,134 486,134" fill="#0B0D14" stroke="#7B2CFF" stroke-width="1.2"/>
+  <text x="502" y="30" fill="#7B2CFF" font-family="'Cascadia Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">MISSION-04 // EXTERNAL DEPLOY (HUGGING FACE SPACES)</text>
+  <text x="502" y="58" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="20" font-weight="700">Movie Rating Prediction Model</text>
+  <text x="502" y="82" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">Regression model estimating movie ratings from release year,</text>
+  <text x="502" y="99" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">runtime, budget, cast/crew scores, and awards metadata.</text>
+  <text x="502" y="120" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9">STATUS: DEPLOYED EXTERNALLY  ·  TABULAR ML</text>
+</svg>
