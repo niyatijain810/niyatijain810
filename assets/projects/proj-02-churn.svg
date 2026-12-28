@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Customer Churn Predictor">
+  <defs>
+    <linearGradient id="pc_proj-02-churn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050609"/><stop offset="100%" stop-color="#0B0D14"/>
+    </linearGradient>
+    <pattern id="pg_proj-02-churn" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#181D2B" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <polygon points="0,14 14,0 460,0 460,206 446,220 0,220" fill="url(#pc_proj-02-churn)"/>
+  <polygon points="0,14 14,0 460,0 460,206 446,220 0,220" fill="url(#pg_proj-02-churn)"/>
+  <rect x="14" y="0" width="160" height="3" fill="#00E5FF"/>
+  <text x="20" y="28" fill="#00E5FF" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">MISSION-02  //  APPLIED ML</text>
+  <text x="20" y="64" fill="#F5F5F5" font-family="'Bahnschrift','Segoe UI',sans-serif" font-size="24" font-weight="700">Customer Churn</text>
+  <text x="20" y="92" fill="#00E5FF" font-family="'Bahnschrift','Segoe UI',sans-serif" font-size="24" font-weight="700">Predictor</text>
+  <rect x="20" y="106" width="84" height="2" fill="#00E5FF"/>
+  <rect x="110" y="106" width="24" height="2" fill="#00E5FF"/>
+  <text x="20" y="136" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12.5">Travel/airline churn risk dashboard powered by Random Forest.</text>
+  <path d="M 24 176 C 120 176, 175 168, 230 156 C 295 144, 355 142, 434 140" fill="none" stroke="#00E5FF" stroke-width="2"/><line x1="24" y1="158" x2="434" y2="158" stroke="#FF2A6D" stroke-opacity="0.4" stroke-dasharray="4 4"/><circle cx="230" cy="156" r="5" fill="#FCEE0A"/>
+  <text x="20" y="200" fill="#00E5FF" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="9.8" letter-spacing="0.8">PUBLIC REPO  ·  SCIKIT-LEARN / STREAMLIT</text>
+  <polygon points="0,14 14,0 460,0 460,206 446,220 0,220" fill="none" stroke="#00E5FF" stroke-width="1.2" stroke-opacity="0.72"/>
+</svg>
