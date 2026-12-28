@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Full-Stack Interpretability Architecture">
+  <defs>
+    <pattern id="ag" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#151926" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <polygon points="0,14 14,0 960,0 960,266 946,280 0,280" fill="#050609"/>
+  <polygon points="0,14 14,0 960,0 960,266 946,280 0,280" fill="url(#ag)"/>
+  <text x="26" y="28" fill="#00E5FF" font-family="'Cascadia Mono','Consolas',ui-monospace,monospace" font-size="11" letter-spacing="1.8">ARCH // 全体構成  —  NEURAL NETWORK REVERSE ENGINEERING LAB</text>
+  <line x1="26" y1="40" x2="934" y2="40" stroke="#1F2538"/>
+
+  <!-- Box 1: Frontend -->
+  <polygon points="26,72 36,62 216,62 216,186 206,196 26,196" fill="#0B0D14" stroke="#00E5FF" stroke-width="1.4"/>
+  <text x="40" y="84" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">01 // WEB CLIENT</text>
+  <text x="40" y="108" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">React 19 + TS</text>
+  <text x="40" y="130" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• SetupGateScreen</text>
+  <text x="40" y="146" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• ComponentMapScreen</text>
+  <text x="40" y="162" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• PatchingLabScreen</text>
+  <text x="40" y="178" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Verify / SAE / Report</text>
+
+  <!-- Arrow 1 -->
+  <line x1="216" y1="128" x2="264" y2="128" stroke="#00E5FF" stroke-width="2"/>
+  <polygon points="264,122 276,128 264,134" fill="#00E5FF"/>
+  <text x="246" y="116" text-anchor="middle" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="8.5">HTTP/SSE</text>
+
+  <!-- Box 2: API -->
+  <polygon points="278,72 288,62 468,62 468,186 458,196 278,196" fill="#0B0D14" stroke="#FCEE0A" stroke-width="1.4"/>
+  <text x="292" y="84" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">02 // BACKEND API</text>
+  <text x="292" y="108" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">FastAPI + SQLite</text>
+  <text x="292" y="130" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• 24 REST routes</text>
+  <text x="292" y="146" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• SSE Event Bus</text>
+  <text x="292" y="162" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Cancellable jobs</text>
+  <text x="292" y="178" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Pydantic v2 schemas</text>
+
+  <!-- Arrow 2 -->
+  <line x1="468" y1="128" x2="516" y2="128" stroke="#FCEE0A" stroke-width="2"/>
+  <polygon points="516,122 528,128 516,134" fill="#FCEE0A"/>
+
+  <!-- Box 3: Core Engine -->
+  <polygon points="530,72 540,62 720,62 720,186 710,196 530,196" fill="#0B0D14" stroke="#FF2A6D" stroke-width="1.4"/>
+  <text x="544" y="84" fill="#FF2A6D" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">03 // CORE ENGINE</text>
+  <text x="544" y="108" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">TransformerBridge</text>
+  <text x="544" y="130" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Attribution &amp; DLA</text>
+  <text x="544" y="146" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Act / Path Patching</text>
+  <text x="544" y="162" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• 5-Test Verification</text>
+  <text x="544" y="178" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• Pretrained SAEs</text>
+
+  <!-- Arrow 3 -->
+  <line x1="720" y1="128" x2="762" y2="128" stroke="#7B2CFF" stroke-width="2" stroke-dasharray="5 3"/>
+  <polygon points="762,122 774,128 762,134" fill="#7B2CFF"/>
+
+  <!-- Box 4: Colab -->
+  <polygon points="776,72 786,62 934,62 934,186 924,196 776,196" fill="#0B0D14" stroke="#7B2CFF" stroke-width="1.4"/>
+  <text x="790" y="84" fill="#7B2CFF" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">04 // GPU OFFLOAD</text>
+  <text x="790" y="108" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="15" font-weight="700">Colab Worker</text>
+  <text x="790" y="130" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• sweep_circuits</text>
+  <text x="790" y="146" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• train_small_sae</text>
+  <text x="790" y="162" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">• safetensors +</text>
+  <text x="790" y="178" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">  COLAB_SYNC_DIR</text>
+
+  <!-- Bottom Contracts bar -->
+  <polygon points="26,216 36,210 934,210 934,254 924,260 26,260" fill="#0B0D14" stroke="#FCEE0A" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="480" y="232" text-anchor="middle" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">FROZEN CONTRACTS (contracts/)  ·  api.schema.json  ·  run.schema.json  ·  thresholds.json</text>
+  <text x="480" y="248" text-anchor="middle" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="9.5">Explicit parallel (Pythia) vs. sequential (GPT-2) topology handling · Equal token-length checks · pytest known-answer suite</text>
+  <polygon points="0,14 14,0 960,0 960,266 946,280 0,280" fill="none" stroke="#252B40" stroke-width="1.2"/>
+</svg>
