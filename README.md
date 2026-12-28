@@ -3,12 +3,12 @@
 
   <br /><br />
 
-  <a href="https://github.com/niyatijain810"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=950&color=FCEE0A&background=05060900&center=true&vCenter=true&width=760&lines=%3E+Building+intelligent+ML+systems.;%3E+Reverse-engineering+small+transformers.;%3E+Shipping+full-stack+AI+tools.;%3E+Turning+ideas+into+verifiable+software.;%3E+Open+to+AI%2FML+%26+SWE+internships." alt="Animated terminal introduction" /></a>
+  <a href="https://github.com/niyatijain810"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=950&color=FCEE0A&background=050609FF&center=true&vCenter=true&width=760&height=46&lines=%3E+Building+intelligent+ML+systems.;%3E+Reverse-engineering+small+transformers.;%3E+Shipping+full-stack+AI+tools.;%3E+Turning+ideas+into+verifiable+software.;%3E+Open+to+AI%2FML+%26+SWE+internships." alt="Animated terminal introduction" /></a>
 
   <br />
 
-  <a href="https://github.com/niyatijain810"><img src="https://img.shields.io/badge/NODE-niyatijain810-FCEE0A?style=for-the-badge&logo=github&logoColor=050609&labelColor=0B0D14" alt="GitHub" /></a>&nbsp;
-  <a href="mailto:niyatijain810@gmail.com"><img src="https://img.shields.io/badge/COMMS-niyatijain810%40gmail.com-00E5FF?style=for-the-badge&logo=gmail&logoColor=050609&labelColor=0B0D14" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/niyatijain810"><img src="https://img.shields.io/badge/NODE-niyatijain810-FCEE0A?style=for-the-badge&logo=github&logoColor=FCEE0A&labelColor=0B0D14" alt="GitHub" /></a>&nbsp;
+  <a href="mailto:niyatijain810@gmail.com"><img src="https://img.shields.io/badge/COMMS-niyatijain810%40gmail.com-00E5FF?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0B0D14" alt="Email" /></a>&nbsp;
   <a href="https://github.com/niyatijain810/neural-network-reverse-engineering-lab"><img src="https://img.shields.io/badge/FLAGSHIP-NN%20REVERSE%20LAB-FF2A6D?style=for-the-badge&labelColor=0B0D14" alt="Flagship Repo" /></a>&nbsp;
   <a href="https://github.com/niyatijain810/churn-predictor"><img src="https://img.shields.io/badge/STATUS-INTERNSHIPS%20OPEN-FCEE0A?style=for-the-badge&labelColor=0B0D14" alt="Open to Internships" /></a>
 </div>
@@ -119,7 +119,7 @@ TECHNOLOGIES ::  Python · PyTorch · TransformerLens · SAE Lens · FastAPI · 
 STATUS       ::  ACTIVE PUBLIC REPOSITORY
 ```
 
-<a href="https://github.com/niyatijain810/neural-network-reverse-engineering-lab"><img src="https://img.shields.io/badge/SOURCE-VIEW%20MISSION--01-FCEE0A?style=for-the-badge&logo=github&logoColor=050609&labelColor=0B0D14" alt="View MISSION-01" /></a>
+<a href="https://github.com/niyatijain810/neural-network-reverse-engineering-lab"><img src="https://img.shields.io/badge/SOURCE-VIEW%20MISSION--01-FCEE0A?style=for-the-badge&logo=github&logoColor=FCEE0A&labelColor=0B0D14" alt="View MISSION-01" /></a>
 
 <br /><br />
 
@@ -135,7 +135,7 @@ TECHNOLOGIES ::  Python · Streamlit · scikit-learn · pandas · NumPy
 STATUS       ::  PUBLIC REPOSITORY (STREAMLIT APP)
 ```
 
-<a href="https://github.com/niyatijain810/churn-predictor"><img src="https://img.shields.io/badge/SOURCE-VIEW%20MISSION--02-00E5FF?style=for-the-badge&logo=github&logoColor=050609&labelColor=0B0D14" alt="View MISSION-02" /></a>
+<a href="https://github.com/niyatijain810/churn-predictor"><img src="https://img.shields.io/badge/SOURCE-VIEW%20MISSION--02-00E5FF?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0B0D14" alt="View MISSION-02" /></a>
 
 <br />
 
@@ -205,8 +205,8 @@ STATUS       ::  PUBLIC REPOSITORY (STREAMLIT APP)
 <img src="./assets/banners/connect-header.svg" alt="Establish Secure Connection" width="100%" />
 
 <div align="center">
-  <a href="https://github.com/niyatijain810"><img src="https://img.shields.io/badge/GITHUB-github.com%2Fniyatijain810-FCEE0A?style=for-the-badge&logo=github&logoColor=050609&labelColor=0B0D14" alt="GitHub" /></a>&nbsp;
-  <a href="mailto:niyatijain810@gmail.com"><img src="https://img.shields.io/badge/EMAIL-niyatijain810%40gmail.com-00E5FF?style=for-the-badge&logo=gmail&logoColor=050609&labelColor=0B0D14" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/niyatijain810"><img src="https://img.shields.io/badge/GITHUB-github.com%2Fniyatijain810-FCEE0A?style=for-the-badge&logo=github&logoColor=FCEE0A&labelColor=0B0D14" alt="GitHub" /></a>&nbsp;
+  <a href="mailto:niyatijain810@gmail.com"><img src="https://img.shields.io/badge/EMAIL-niyatijain810%40gmail.com-00E5FF?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0B0D14" alt="Email" /></a>&nbsp;
   <img src="https://img.shields.io/badge/LOCATION-AHMEDABAD%2C%20IN-FF2A6D?style=for-the-badge&labelColor=0B0D14" alt="Location" />
 
   <br /><br />
