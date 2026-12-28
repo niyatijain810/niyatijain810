@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+﻿name: Generate Contribution Snake
 
 on:
   schedule:
@@ -7,6 +7,12 @@ on:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
 
 permissions:
   contents: write
