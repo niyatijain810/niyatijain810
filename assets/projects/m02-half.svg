@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" width="480" height="236" role="img" aria-label="Customer Churn Predictor">
+  <defs>
+    <pattern id="mh_m02-half" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#161B2A" stroke-width="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="236" fill="#050609"/>
+  <polygon points="10,18 20,8 470,8 470,218 460,228 10,228" fill="#0B0D14" stroke="#00E5FF" stroke-width="1.3"/>
+  <polygon points="10,18 20,8 470,8 470,218 460,228 10,228" fill="url(#mh_m02-half)"/>
+  <rect x="20" y="8" width="170" height="3" fill="#00E5FF"/>
+  <text x="26" y="32" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700" letter-spacing="1.4">MISSION-02 // APPLIED ML</text>
+  <text x="26" y="64" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="24" font-weight="700">Customer Churn</text>
+  <text x="26" y="92" fill="#00E5FF" font-family="'Bahnschrift',sans-serif" font-size="24" font-weight="700">Predictor</text>
+  <text x="26" y="118" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">Interactive Streamlit dashboard scoring travel &amp; airline</text>
+  <text x="26" y="135" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">customer churn risk using a Random Forest classifier.</text>
+  <path d="M 26 166 C 140 166, 200 158, 250 150 C 310 142, 375 140, 452 138" fill="none" stroke="#00E5FF" stroke-width="2"/><line x1="26" y1="152" x2="452" y2="152" stroke="#FF2A6D" stroke-opacity="0.4" stroke-dasharray="4 4"/><circle cx="250" cy="150" r="4.5" fill="#FCEE0A"/>
+  <text x="26" y="188" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9.5">PYTHON · STREAMLIT · SCIKIT-LEARN · PANDAS · NUMPY</text>
+  <rect x="26" y="198" width="186" height="22" fill="#050609" stroke="#00E5FF" stroke-width="1"/>
+  <text x="119" y="213" text-anchor="middle" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9.5" font-weight="700">OPEN REPOSITORY →</text>
+</svg>
