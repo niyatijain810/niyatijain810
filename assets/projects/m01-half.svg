@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" width="480" height="236" role="img" aria-label="Neural Network Reverse Eng. Lab">
+  <defs>
+    <pattern id="mh_m01-half" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#161B2A" stroke-width="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="236" fill="#050609"/>
+  <polygon points="10,18 20,8 470,8 470,218 460,228 10,228" fill="#0B0D14" stroke="#FCEE0A" stroke-width="1.3"/>
+  <polygon points="10,18 20,8 470,8 470,218 460,228 10,228" fill="url(#mh_m01-half)"/>
+  <rect x="20" y="8" width="170" height="3" fill="#FCEE0A"/>
+  <text x="26" y="32" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700" letter-spacing="1.4">MISSION-01 // FLAGSHIP</text>
+  <text x="26" y="64" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="24" font-weight="700">Neural Network</text>
+  <text x="26" y="92" fill="#FCEE0A" font-family="'Bahnschrift',sans-serif" font-size="24" font-weight="700">Reverse Eng. Lab</text>
+  <text x="26" y="118" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">Causal circuit discovery &amp; 5-test verification workbench</text>
+  <text x="26" y="135" fill="#A0A0A0" font-family="'Segoe UI',sans-serif" font-size="12">for GPT-2 Small, Pythia-70M, and Pythia-160M.</text>
+  <path d="M 26 160 C 120 160, 175 142, 260 156 C 340 168, 390 144, 452 150" fill="none" stroke="#FCEE0A" stroke-width="2"/><circle cx="175" cy="150" r="3.5" fill="#00E5FF"/><circle cx="340" cy="156" r="3.5" fill="#FF2A6D"/><circle cx="452" cy="150" r="4.5" fill="#FCEE0A"/>
+  <text x="26" y="188" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9.5">PYTHON · PYTORCH · FASTAPI · REACT 19 · TS · PYTEST</text>
+  <rect x="26" y="198" width="186" height="22" fill="#050609" stroke="#FCEE0A" stroke-width="1"/>
+  <text x="119" y="213" text-anchor="middle" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="9.5" font-weight="700">OPEN REPOSITORY →</text>
+</svg>
