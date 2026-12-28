@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="Evidence Verification Hierarchy">
+  <polygon points="0,12 12,0 960,0 960,164 948,176 0,176" fill="#050609" stroke="#252B40" stroke-width="1"/>
+  <text x="26" y="28" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="11" letter-spacing="1.8">METHODOLOGY // 証拠階層  —  FROM ATTRIBUTION TO CAUSAL PROOF</text>
+
+  <!-- Step 1 -->
+  <polygon points="26,56 34,48 228,48 228,136 220,144 26,144" fill="#0B0D14" stroke="#00E5FF" stroke-width="1.3"/>
+  <text x="40" y="72" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">STAGE 01 // GATE 0</text>
+  <text x="40" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Sanity Check</text>
+  <text x="40" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">&gt;= 90% sign match</text>
+  <text x="40" y="132" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Equal token lengths</text>
+
+  <line x1="228" y1="96" x2="256" y2="96" stroke="#00E5FF" stroke-width="2"/><polygon points="256,90 266,96 256,102" fill="#00E5FF"/>
+
+  <!-- Step 2 -->
+  <polygon points="268,56 276,48 466,48 466,136 458,144 268,144" fill="#0B0D14" stroke="#7B2CFF" stroke-width="1.3"/>
+  <text x="282" y="72" fill="#7B2CFF" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">STAGE 02 // OBSERVED</text>
+  <text x="282" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Attribution &amp; SAEs</text>
+  <text x="282" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">DLA &amp; feature probes</text>
+  <text x="282" y="132" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Correlational signals</text>
+
+  <line x1="466" y1="96" x2="494" y2="96" stroke="#FF2A6D" stroke-width="2"/><polygon points="494,90 504,96 494,102" fill="#FF2A6D"/>
+
+  <!-- Step 3 -->
+  <polygon points="506,56 514,48 704,48 704,136 696,144 506,144" fill="#0B0D14" stroke="#FF2A6D" stroke-width="1.3"/>
+  <text x="520" y="72" fill="#FF2A6D" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">STAGE 03 // TESTED</text>
+  <text x="520" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Causal Patching</text>
+  <text x="520" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Activation / Path patch</text>
+  <text x="520" y="132" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Feature steering</text>
+
+  <line x1="704" y1="96" x2="732" y2="96" stroke="#FCEE0A" stroke-width="2"/><polygon points="732,90 742,96 732,102" fill="#FCEE0A"/>
+
+  <!-- Step 4 -->
+  <polygon points="744,56 752,48 934,48 934,136 926,144 744,144" fill="#171506" stroke="#FCEE0A" stroke-width="1.5"/>
+  <text x="758" y="72" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="10" font-weight="700">STAGE 04 // VERIFIED</text>
+  <text x="758" y="96" fill="#FCEE0A" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">5-Test Bar (T2)</text>
+  <text x="758" y="118" fill="#F5F5F5" font-family="'Consolas',monospace" font-size="10">Faith ≥0.80 · Comp ≤0.20</text>
+  <text x="758" y="132" fill="#F5F5F5" font-family="'Consolas',monospace" font-size="10">Min ≥0.02 · &gt;p95 rand</text>
+</svg>
