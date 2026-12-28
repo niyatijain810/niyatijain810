@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="220" height="42">
+  <polygon points="0,8 8,0 220,0 220,34 212,42 0,42" fill="#0B0D14" stroke="#FCEE0A" stroke-width="1.1"/>
+  <rect x="0" y="8" width="4" height="26" fill="#FCEE0A"/>
+  <text x="14" y="19" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="9" letter-spacing="1.4">NAVIGATION // 目次</text>
+  <text x="14" y="34" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="13" font-weight="700" letter-spacing="1">SYSTEM INDEX</text>
+</svg>
