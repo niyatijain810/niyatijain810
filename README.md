@@ -3,15 +3,9 @@
 
   <br />
 
-  <a href="https://github.com/niyatijain810">
-    <img src="https://img.shields.io/badge/GitHub-niyatijain810-E6EDF3?style=flat-square&logo=github&logoColor=E6EDF3&labelColor=1B2430" alt="GitHub" />
-  </a>
-  <a href="https://github.com/niyatijain810/neural-network-reverse-engineering-lab">
-    <img src="https://img.shields.io/badge/Flagship-NN%20Reverse%20Engineering%20Lab-B7A1F0?style=flat-square&labelColor=1B2430" alt="Flagship Project" />
-  </a>
-  <a href="https://github.com/niyatijain810/churn-predictor">
-    <img src="https://img.shields.io/badge/Applied%20ML-Churn%20Predictor-7FA8F5?style=flat-square&labelColor=1B2430" alt="Churn Predictor" />
-  </a>
+  <a href="https://github.com/niyatijain810"><img src="https://img.shields.io/badge/GitHub-niyatijain810-E6EDF3?style=flat-square&logo=github&logoColor=E6EDF3&labelColor=1B2430" alt="GitHub" /></a>&nbsp;
+  <a href="https://github.com/niyatijain810/neural-network-reverse-engineering-lab"><img src="https://img.shields.io/badge/Flagship-NN%20Reverse%20Engineering%20Lab-B7A1F0?style=flat-square&labelColor=1B2430" alt="Flagship Project" /></a>&nbsp;
+  <a href="https://github.com/niyatijain810/churn-predictor"><img src="https://img.shields.io/badge/Applied%20ML-Churn%20Predictor-7FA8F5?style=flat-square&labelColor=1B2430" alt="Churn Predictor" /></a>
 </div>
 
 <br />
